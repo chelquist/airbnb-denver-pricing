@@ -6,9 +6,9 @@ IS final project: predicting Airbnb nightly prices in Denver with regression mod
 
 ## Final notebook
 
-[Airbnb_Denver_Final_Project.ipynb](Airbnb_Denver_Final_Project.ipynb)
+[Airbnb Denver Final Project.ipynb](Airbnb%20Denver%20Final%20Project.ipynb)
 
-If GitHub shows "Unable to render code block," open it in Colab instead: [Open in Colab](https://colab.research.google.com/github/chelquist/airbnb-denver-pricing/blob/main/Airbnb_Denver_Final_Project.ipynb)
+If GitHub shows "Unable to render code block," open it in Colab instead: [Open in Colab](https://colab.research.google.com/github/chelquist/airbnb-denver-pricing/blob/main/Airbnb%20Denver%20Final%20Project.ipynb)
 
 ## Video presentation
 
